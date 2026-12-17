@@ -1,17 +1,19 @@
+from pathlib import Path
 import os
 
-ENTRY = """Iced Matcha Latte (1 glass)
-Sift 4 g ceremonial matcha into a bowl. Add 50 g water at 80°C; whisk in a fast M motion for 20 seconds until smooth, lightly frothy and clump-free.
-Put 100 g ice, 180 g cold milk and 12 g honey in a glass; stir. Slowly pour the matcha over the ice so it layers on top. Stir before drinking.
-Tip: never use boiling water—it turns ceremonial matcha bitter; 80°C keeps it sweet and vivid green."""
+RECIPE_LINES = [
+    "Iced Matcha Latte, 1 glass",
+    "Whisk 4 g sifted ceremonial matcha with 50 g water at 80°C in a bowl, fast M strokes for 20 seconds, until glossy, lightly foamy, no clumps.",
+    "In a glass stir 12 g honey into 180 g cold milk, add 100 g ice, then pour the matcha slowly over the ice so it sits as a clean green layer on top. Stir to drink.",
+    "Tip: water hotter than 80°C scalds matcha bitter; 80°C keeps it sweet and bright.",
+]
 
 
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+def write_entry():
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text("\n".join(RECIPE_LINES), encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
