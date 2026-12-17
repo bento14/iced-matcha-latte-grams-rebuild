@@ -10,8 +10,9 @@ One short, simple iced matcha latte recipe in grams — entry for the
 `main.py` (Python 3.13, standard library only) writes the recipe to
 `entry.txt` in `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
 
-The balance: 4 g ceremonial matcha whisked with 50 g water at 80°C
-(a concentrated 1:12.5 shot that froths without clumps), layered
-over 100 g ice, 180 g cold milk and 12 g honey (matcha:milk 1:45,
-sweetener 6.7% of the milk). Boiling water turns ceremonial matcha
-bitter; 80°C keeps it sweet and vivid green.
+The balance (v2): 3 g ceremonial matcha sifted and whisked with
+45 g water at 75°C and 10 g honey (honey dissolved in the warm
+shot, not cold milk; a 1:15 whisk ratio that froths without
+clumps), poured slowly over 90 g ice and 160 g cold milk so it
+layers green on top. Less dilution than v1 as the ice melts,
+and the tip is the ratio, not a repeated temperature.
