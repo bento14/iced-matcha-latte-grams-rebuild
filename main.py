@@ -3,9 +3,12 @@ import os
 
 RECIPE_LINES = [
     "Iced Matcha Latte, 1 glass",
-    "Whisk 4 g sifted ceremonial matcha with 50 g water at 80°C in a bowl, fast M strokes for 20 seconds, until glossy, lightly foamy, no clumps.",
-    "In a glass stir 12 g honey into 180 g cold milk, add 100 g ice, then pour the matcha slowly over the ice so it sits as a clean green layer on top. Stir to drink.",
-    "Tip: water hotter than 80°C scalds matcha bitter; 80°C keeps it sweet and bright.",
+    "Sift 3 g ceremonial matcha. Add 45 g water at 75°C and 10 g "
+    "honey; whisk in fast W strokes for 20 seconds, until frothy, no clumps.",
+    "Put 90 g ice and 160 g cold milk in a glass; pour the matcha "
+    "slowly over the ice to layer green on top. Stir before drinking.",
+    "Tip: whisk at 1:15, 1 g matcha to 15 g water — it froths well "
+    "and stays vivid as the ice melts.",
 ]
 
 
